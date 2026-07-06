@@ -98,4 +98,4 @@ If this tool helps you, don’t forget to **star** the repository!
 ---
 
 <br>
-<p align="right"><em>Made with ❤️ by ruthvik sharma</em></p>
+<p align="right"><em>Made with ❤️ by Madhusudhan Reddy</em></p>
